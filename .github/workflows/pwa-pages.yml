@@ -4,6 +4,9 @@ name: Deploy PWA
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - 'brand/**'
+      - 'CLAUDE.md'
   workflow_dispatch:
 
 permissions:
