@@ -5,6 +5,9 @@ name: Build apps
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - 'brand/**'
+      - 'CLAUDE.md'
   workflow_dispatch:
 
 jobs:
